@@ -1,0 +1,1 @@
+call wrong = diagnostic(Dense[5], Dense[2])

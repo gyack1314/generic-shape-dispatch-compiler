@@ -1,0 +1,9 @@
+fn calibrate<N,M>(raw: View[N], ref: Dense[M]) where N = 2*M {
+  when known(N) and N == 4 and dense(raw) {
+    fast(raw, ref)
+  } else {
+    step_fold(raw, ref, order=source)
+  }
+}
+fn fast(raw: Dense[4], ref: Dense[2]) = step_fold(raw, ref, order=source)
+public entry diagnostic -> calibrate

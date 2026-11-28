@@ -1,0 +1,4 @@
+call diagA = diagnostic(Dense[4], Dense[2])
+call diagB = diagnostic(Strided[4], Dense[2])
+call diagC = diagnostic(View[N], Dense[3])
+export open diagD = diagnostic(View[N], Dense[M])

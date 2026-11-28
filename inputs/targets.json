@@ -1,0 +1,21 @@
+{
+  "compact": {
+    "code_bytes": 44,
+    "temporary_words": 7,
+    "dynamic_loops": false
+  },
+  "standard": {
+    "code_bytes": 130,
+    "temporary_words": 12,
+    "dynamic_loops": true
+  },
+  "cost_model": {
+    "shared_call": 4,
+    "entry": 5,
+    "static_body_base": 7,
+    "static_per_element": 4,
+    "loop_body": 18,
+    "view_check": 5
+  },
+  "rule": "每次累积更新都按源声明顺序产生一个观测。"
+}
